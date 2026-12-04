@@ -31,6 +31,11 @@ HIROMEIROの読みは「ひろめいろ」です。アクセントは平板で�
 
 https://github.com/947dTech/HIROMEIRO/releases
 
+(オプション)Windows用トラッキングソフトは同梱していますが、
+個別のダウンロードが必要な場合は以下からダウンロードしてください。
+
+https://github.com/947dTech/mediapipe_transceiver_app/releases
+
 ### 取扱説明書について
 
 同梱のHTMLを参照してください。
